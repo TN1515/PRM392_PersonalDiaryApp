@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Light Theme Colors -->
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary_blue_light">#64B5F6</color>
+    <color name="primary_blue_dark">#1976D2</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_teal">#009688</color>
+    <color name="accent_orange">#FF9800</color>
+    <color name="accent_red">#F44336</color>
+    <color name="secondary_purple">#9C27B0</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#FAFAFA</color>
+    <color name="background_card_light">#FFFFFF</color>
+    <color name="surface_light">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary_light">#212121</color>
+    <color name="text_secondary_light">#757575</color>
+    <color name="text_hint_light">#BDBDBD</color>
+    
+    <!-- Dark Theme Colors -->
+    <color name="primary_blue_dark_theme">#90CAF9</color>
+    <color name="accent_green_dark">#81C784</color>
+    <color name="accent_teal_dark">#4DB6AC</color>
+    <color name="accent_orange_dark">#FFB74D</color>
+    <color name="accent_red_dark">#E57373</color>
+    
+    <!-- Dark Background Colors -->
+    <color name="background_dark">#121212</color>
+    <color name="background_card_dark">#1E1E1E</color>
+    <color name="surface_dark">#2C2C2C</color>
+    
+    <!-- Dark Text Colors -->
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B3B3B3</color>
+    <color name="text_hint_dark">#666666</color>
+</resources>

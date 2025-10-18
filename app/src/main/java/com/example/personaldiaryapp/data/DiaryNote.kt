@@ -1,0 +1,14 @@
+package com.example.personaldiaryapp.data
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+import java.util.Date
+
+@Entity(tableName = "diary_notes")
+data class DiaryNote(
+    @PrimaryKey(autoGenerate = true)
+    val id: Long = 0,
+    val title: String,
+    val content: String,
+    val date: Long = System.currentTimeMillis()
+)
